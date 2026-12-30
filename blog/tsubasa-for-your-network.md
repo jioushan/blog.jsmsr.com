@@ -8,7 +8,9 @@ description: https://github.com/AFK-in-RL/tsubasa
 
 Today, I want to introduce you to a project I think is pretty amazing.
 
-You know, whenever I need to get a peer-to-peer or client-server VPN up and running quickly, WireGuard is usually my first choice.
+You know,if u want quick Peer to Peer/or Server to Client Create network, Better choose its wg(wireguard)
+
+How to create wg not hard, u can read i often 3 years write something.
 
 Setting up WireGuard is pretty straightforward. I’ve written about it a few times over the past three years, so if you’re just getting started, feel free to check out those posts.
 
